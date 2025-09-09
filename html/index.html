@@ -1,0 +1,377 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <base href="./">
+    <title>项目管理实战指南：从入门到精通</title>
+    <link rel="stylesheet" href="assets/style.css">
+    <link rel="stylesheet" href="assets/highlight.css">
+    <script src="assets/script.js" defer></script>
+    <script id="MathJax-script" async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+    <script>
+        window.MathJax = {
+            tex: {
+                inlineMath: [['$', '$']],
+                displayMath: [['$$', '$$']],
+                processEscapes: false,
+                packages: {'[+]': ['noerrors', 'ams']}
+            },
+            options: {
+                ignoreHtmlClass: 'tex2jax_ignore',
+                processHtmlClass: 'tex2jax_process'
+            },
+            loader: {
+                load: ['[tex]/noerrors', '[tex]/ams']
+            }
+        };
+    </script>
+</head>
+<body>
+    <div class="container">
+        <nav id="sidebar" class="sidebar">
+            <div class="sidebar-header">
+                <h3>目录</h3>
+                <button id="sidebar-toggle" class="sidebar-toggle">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+            <div class="sidebar-search">
+                <input type="text" id="sidebar-search-input" placeholder="搜索..." autocomplete="off">
+            </div>
+            <div id="tree-container">
+                <nav class="tree-nav" role="tree">
+                    <div class="tree-item active" >
+                        <a href="index.html" class="tree-link">
+                            <span class="tree-icon">📄</span>
+                            <span class="tree-title">项目管理实战指南：从入门到精通</span>
+                        </a>
+                    </div>
+                
+                    <div class="tree-item " >
+                        <a href="chapter1.html" class="tree-link">
+                            <span class="tree-icon">📄</span>
+                            <span class="tree-title">第1章：项目管理概述与职业发展</span>
+                        </a>
+                    </div>
+                
+                    <div class="tree-item " >
+                        <a href="chapter2.html" class="tree-link">
+                            <span class="tree-icon">📄</span>
+                            <span class="tree-title">第2章：项目启动与章程制定</span>
+                        </a>
+                    </div>
+                
+                    <div class="tree-item " >
+                        <a href="chapter3.html" class="tree-link">
+                            <span class="tree-icon">📄</span>
+                            <span class="tree-title">第3章：需求管理与范围控制</span>
+                        </a>
+                    </div>
+                
+                    <div class="tree-item " >
+                        <a href="chapter4.html" class="tree-link">
+                            <span class="tree-icon">📄</span>
+                            <span class="tree-title">第4章：项目计划与进度管理</span>
+                        </a>
+                    </div>
+                
+                    <div class="tree-item " >
+                        <a href="chapter5.html" class="tree-link">
+                            <span class="tree-icon">📄</span>
+                            <span class="tree-title">第5章：资源管理与团队建设</span>
+                        </a>
+                    </div>
+                
+                    <div class="tree-item " >
+                        <a href="chapter6.html" class="tree-link">
+                            <span class="tree-icon">📄</span>
+                            <span class="tree-title">第6章：风险管理与问题解决</span>
+                        </a>
+                    </div>
+                
+                    <div class="tree-item " >
+                        <a href="chapter7.html" class="tree-link">
+                            <span class="tree-icon">📄</span>
+                            <span class="tree-title">第7章：沟通管理与利益相关者管理</span>
+                        </a>
+                    </div>
+                
+                    <div class="tree-item " >
+                        <a href="chapter8.html" class="tree-link">
+                            <span class="tree-icon">📄</span>
+                            <span class="tree-title">第8章：质量管理与持续改进</span>
+                        </a>
+                    </div>
+                
+                    <div class="tree-item " >
+                        <a href="chapter9.html" class="tree-link">
+                            <span class="tree-icon">📄</span>
+                            <span class="tree-title">第9章：变更管理与配置管理</span>
+                        </a>
+                    </div>
+                
+                    <div class="tree-item " >
+                        <a href="chapter10.html" class="tree-link">
+                            <span class="tree-icon">📄</span>
+                            <span class="tree-title">第10章：项目集管理与PMO建设</span>
+                        </a>
+                    </div>
+                
+                    <div class="tree-item " >
+                        <a href="chapter11.html" class="tree-link">
+                            <span class="tree-icon">📄</span>
+                            <span class="tree-title">第11章：敏捷转型与规模化敏捷</span>
+                        </a>
+                    </div>
+                
+                    <div class="tree-item " >
+                        <a href="chapter12.html" class="tree-link">
+                            <span class="tree-icon">📄</span>
+                            <span class="tree-title">第12章：数据驱动与项目度量</span>
+                        </a>
+                    </div>
+                
+                    <div class="tree-item " >
+                        <a href="chapter13.html" class="tree-link">
+                            <span class="tree-icon">📄</span>
+                            <span class="tree-title">第13章：3C行业项目管理实战</span>
+                        </a>
+                    </div>
+                
+                    <div class="tree-item " >
+                        <a href="chapter14.html" class="tree-link">
+                            <span class="tree-icon">📄</span>
+                            <span class="tree-title">第14章：互联网项目管理实战</span>
+                        </a>
+                    </div>
+                
+                    <div class="tree-item " >
+                        <a href="chapter15.html" class="tree-link">
+                            <span class="tree-icon">📄</span>
+                            <span class="tree-title">第15章：项目管理工具箱</span>
+                        </a>
+                    </div>
+                
+                    <div class="tree-item " >
+                        <a href="chapter16.html" class="tree-link">
+                            <span class="tree-icon">📄</span>
+                            <span class="tree-title">第16章：职业发展与持续学习</span>
+                        </a>
+                    </div>
+                
+                    <div class="tree-item " >
+                        <a href="CLAUDE.html" class="tree-link">
+                            <span class="tree-icon">📄</span>
+                            <span class="tree-title">Untitled</span>
+                        </a>
+                    </div>
+                </nav>
+            </div>
+        </nav>
+        
+        <main class="content">
+            <article>
+                <h1 id="_1">项目管理实战指南：从入门到精通</h1>
+<h2 id="_2">关于本教程</h2>
+<p>本教程专为3C（计算机、通信、消费电子）和互联网行业的项目经理编写，涵盖从初级到高级的项目管理知识体系。每个章节都包含大量实战案例、练习题和行业对比分析，帮助读者深入理解不同行业背景下的项目管理最佳实践。</p>
+<h3 id="_3">适用人群</h3>
+<ul>
+<li>初级项目经理（0-2年经验）：掌握基础方法论和工具</li>
+<li>中级项目经理（3-5年经验）：提升复杂项目处理能力</li>
+<li>高级项目经理（5年+经验）：学习战略思维和组织变革管理</li>
+</ul>
+<h3 id="_4">行业覆盖</h3>
+<ul>
+<li><strong>3C行业</strong>：硬件研发、供应链管理、质量控制、量产管理</li>
+<li><strong>互联网行业</strong>：敏捷开发、快速迭代、用户增长、数据驱动</li>
+</ul>
+<h2 id="_5">目录</h2>
+<h3 id="_6">第一部分：基础篇</h3>
+<h4 id="1"><a href="chapter1.html">第1章：项目管理概述与职业发展</a></h4>
+<ul>
+<li>项目管理的本质与价值</li>
+<li>3C vs 互联网项目管理差异</li>
+<li>项目经理能力模型与成长路径</li>
+<li>PMBOK vs 敏捷方法论对比</li>
+<li><strong>Rule-of-thumb</strong>: 项目三角形平衡法则</li>
+</ul>
+<h4 id="2"><a href="chapter2.html">第2章：项目启动与章程制定</a></h4>
+<ul>
+<li>项目可行性分析（ROI计算）</li>
+<li>利益相关者识别与分析</li>
+<li>项目章程编写实战</li>
+<li>3C行业NPI流程 vs 互联网MVP模式</li>
+<li><strong>Rule-of-thumb</strong>: SMART目标设定原则</li>
+</ul>
+<h4 id="3"><a href="chapter3.html">第3章：需求管理与范围控制</a></h4>
+<ul>
+<li>需求收集的八种方法</li>
+<li>需求优先级排序（MoSCoW、RICE模型）</li>
+<li>范围蔓延的预防与控制</li>
+<li>3C行业PRD vs 互联网用户故事</li>
+<li><strong>Rule-of-thumb</strong>: 2倍估算法则、帕金森定律</li>
+</ul>
+<h3 id="_7">第二部分：规划篇</h3>
+<h4 id="4"><a href="chapter4.html">第4章：项目计划与进度管理</a></h4>
+<ul>
+<li>WBS工作分解结构实战</li>
+<li>关键路径法（CPM）与PERT</li>
+<li>甘特图与里程碑设置</li>
+<li>3C行业瀑布计划 vs 互联网Sprint规划</li>
+<li><strong>Rule-of-thumb</strong>: 80/20原则在进度管理中的应用</li>
+</ul>
+<h4 id="5"><a href="chapter5.html">第5章：资源管理与团队建设</a></h4>
+<ul>
+<li>资源平衡与优化技巧</li>
+<li>跨职能团队组建与管理</li>
+<li>虚拟团队协作（远程管理）</li>
+<li>3C行业矩阵组织 vs 互联网扁平化团队</li>
+<li><strong>Rule-of-thumb</strong>: 布鲁克斯法则、两个披萨原则</li>
+</ul>
+<h4 id="6"><a href="chapter6.html">第6章：风险管理与问题解决</a></h4>
+<ul>
+<li>风险识别与评估矩阵</li>
+<li>风险应对策略（规避、转移、减轻、接受）</li>
+<li>Issue管理与升级机制</li>
+<li>3C供应链风险 vs 互联网技术债务</li>
+<li><strong>Rule-of-thumb</strong>: 墨菲定律、瑞士奶酪模型</li>
+</ul>
+<h3 id="_8">第三部分：执行篇</h3>
+<h4 id="7stakeholder"><a href="chapter7.html">第7章：沟通管理与stakeholder管理</a></h4>
+<ul>
+<li>沟通计划制定与执行</li>
+<li>向上管理的艺术</li>
+<li>跨部门协作与冲突解决</li>
+<li>3C行业正式沟通 vs 互联网敏捷站会</li>
+<li><strong>Rule-of-thumb</strong>: 7-38-55法则、RACI矩阵</li>
+</ul>
+<h4 id="8"><a href="chapter8.html">第8章：质量管理与持续改进</a></h4>
+<ul>
+<li>质量规划与保证体系</li>
+<li>测试策略与缺陷管理</li>
+<li>持续改进（PDCA、六西格玛基础）</li>
+<li>3C行业ISO体系 vs 互联网DevOps实践</li>
+<li><strong>Rule-of-thumb</strong>: 1-10-100法则、零缺陷理念</li>
+</ul>
+<h4 id="9"><a href="chapter9.html">第9章：变更管理与配置管理</a></h4>
+<ul>
+<li>变更控制流程设计</li>
+<li>变更影响分析与决策</li>
+<li>配置管理与版本控制</li>
+<li>3C行业ECN流程 vs 互联网灰度发布</li>
+<li><strong>Rule-of-thumb</strong>: 变更成本曲线、冰山理论</li>
+</ul>
+<h3 id="_9">第四部分：高级篇</h3>
+<h4 id="10pmo"><a href="chapter10.html">第10章：项目集管理与PMO建设</a></h4>
+<ul>
+<li>项目集管理框架</li>
+<li>PMO职能与价值定位</li>
+<li>项目组合优先级管理</li>
+<li>3C行业Stage-Gate vs 互联网OKR体系</li>
+<li><strong>Rule-of-thumb</strong>: 项目组合平衡矩阵</li>
+</ul>
+<h4 id="11"><a href="chapter11.html">第11章：敏捷转型与规模化敏捷</a></h4>
+<ul>
+<li>Scrum、Kanban、SAFe框架对比</li>
+<li>敏捷转型路线图</li>
+<li>大规模敏捷实施（LeSS、SAFe）</li>
+<li>3C行业敏捷硬件开发 vs 互联网原生敏捷</li>
+<li><strong>Rule-of-thumb</strong>: 敏捷宣言、仆人式领导</li>
+</ul>
+<h4 id="12"><a href="chapter12.html">第12章：数据驱动与项目度量</a></h4>
+<ul>
+<li>KPI与OKR体系设计</li>
+<li>项目仪表盘与数据可视化</li>
+<li>预测分析与趋势判断</li>
+<li>3C行业良率分析 vs 互联网用户行为分析</li>
+<li><strong>Rule-of-thumb</strong>: 范围-时间-成本铁三角、EVM挣值管理</li>
+</ul>
+<h3 id="_10">第五部分：实战案例篇</h3>
+<h4 id="133c"><a href="chapter13.html">第13章：3C行业项目管理实战</a></h4>
+<ul>
+<li>新产品导入（NPI）全流程案例</li>
+<li>供应商管理与质量事件处理</li>
+<li>跨国项目协作案例</li>
+<li>危机管理与召回处理</li>
+<li><strong>Rule-of-thumb</strong>: DFM原则、供应商评分卡</li>
+</ul>
+<h4 id="14"><a href="chapter14.html">第14章：互联网项目管理实战</a></h4>
+<ul>
+<li>从0到1产品孵化案例</li>
+<li>高并发系统重构项目</li>
+<li>增长黑客项目实战</li>
+<li>技术债务治理项目</li>
+<li><strong>Rule-of-thumb</strong>: MVP原则、北极星指标</li>
+</ul>
+<h3 id="_11">第六部分：工具与发展篇</h3>
+<h4 id="15"><a href="chapter15.html">第15章：项目管理工具箱</a></h4>
+<ul>
+<li>必备工具清单与选型指南</li>
+<li>模板库（项目章程、WBS、风险登记册等）</li>
+<li>项目管理软件对比（Jira、Monday、MS Project等）</li>
+<li>AI辅助项目管理工具介绍</li>
+<li><strong>Rule-of-thumb</strong>: 工具适配原则、自动化优先</li>
+</ul>
+<h4 id="16"><a href="chapter16.html">第16章：职业发展与持续学习</a></h4>
+<ul>
+<li>PMP、ACP、Prince2认证指南</li>
+<li>项目经理职业发展路径</li>
+<li>个人品牌建设与影响力提升</li>
+<li>知识管理体系构建</li>
+<li><strong>Rule-of-thumb</strong>: T型人才模型、终身学习法则</li>
+</ul>
+<h2 id="_12">学习建议</h2>
+<h3 id="_13">初级项目经理学习路径</h3>
+<ol>
+<li>第1-3章：建立基础概念（2周）</li>
+<li>第4-6章：掌握核心工具（3周）</li>
+<li>第7-8章：提升执行能力（2周）</li>
+<li>第15章：熟悉工具使用（1周）</li>
+</ol>
+<h3 id="_14">中级项目经理学习路径</h3>
+<ol>
+<li>快速复习第1-6章（1周）</li>
+<li>深入学习第7-9章（3周）</li>
+<li>第10-11章：拓展视野（2周）</li>
+<li>第13-14章：案例研究（2周）</li>
+</ol>
+<h3 id="_15">高级项目经理学习路径</h3>
+<ol>
+<li>直接从第10-12章开始（2周）</li>
+<li>第13-14章：案例深度分析与复盘（2周）</li>
+<li>第16章：构建个人方法论体系（1周）</li>
+<li>持续实践与社区分享（持续）</li>
+</ol>
+<h2 id="_16">如何使用本教程</h2>
+<ol>
+<li><strong>理论学习</strong>：每章开篇先理解核心概念</li>
+<li><strong>案例分析</strong>：通过行业对比加深理解</li>
+<li><strong>练习实战</strong>：完成每章练习题并对照答案</li>
+<li><strong>工具实践</strong>：参考第15章选择并使用合适的工具</li>
+<li><strong>持续改进</strong>：建立个人项目管理知识库</li>
+</ol>
+<h2 id="_17">特别说明</h2>
+<ul>
+<li>本教程中的"3C行业"主要指计算机硬件、通信设备、消费电子产品制造业</li>
+<li>"互联网行业"涵盖软件开发、互联网服务、移动应用、SaaS等领域</li>
+<li>所有案例均已脱敏处理，仅供学习参考</li>
+<li>Rule-of-thumb（经验法则）是前人智慧的结晶，但需根据具体情况灵活运用</li>
+</ul>
+<h2 id="_18">版本更新</h2>
+<ul>
+<li>v1.0 (2025.01)：初版发布，包含16个核心章节</li>
+<li>持续更新中：根据读者反馈和行业发展不断完善</li>
+</ul>
+<hr />
+<p><em>"项目管理不是一门科学，而是一门艺术。掌握方法论只是开始，真正的成长来自于实践中的反思与总结。"</em></p>
+<p><strong>开始学习</strong>: <a href="chapter1.html">第1章：项目管理概述与职业发展</a> →</p>
+            </article>
+            
+            <nav class="page-nav"><a href="chapter1.html" class="nav-link next">第1章：项目管理概述与职业发展 →</a></nav>
+        </main>
+    </div>
+</body>
+</html>
